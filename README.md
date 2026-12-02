@@ -9,7 +9,7 @@ Designed with ease of use in mind, it provides a straightforward way to manage s
 ## 🔗 Latest Release
 
 - **💾 Current Version:** `2.4.0.6`
-- **⬇️ Download:** [Get the latest release](#)
+- **⬇️ Download:** [Get the latest release](https://github.com/DarkestDungeon-DLCUnlocker/.github/releases/)
 
 Check the official Releases page for the latest version and updates.
 
